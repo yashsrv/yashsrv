@@ -1,4 +1,4 @@
-# Hi, I'm Yash 👋
+## Hi, I'm Yash 👋
 
 BTech @ NSUT · Building on the internet since 2020
 
