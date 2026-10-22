@@ -2,9 +2,9 @@
 
 BTech @ NSUT · Building on the internet since 2020
 
-- 🧩 Open-source contributor @ [MIT App Inventor](https://github.com/mit-cml/appinventor-sources/pulls?q=is%3Apr+author%3Ayashsrv+is%3Amerged)
-- 📱 Built [YouTags Pro](https://play.google.com/store/apps/details?id=com.youtags.pro), 250K+ downloads on Google Play
-- ⚙️ Backend & DevOps
+- Open-source contributor @ [MIT App Inventor](https://github.com/mit-cml/appinventor-sources/pulls?q=is%3Apr+author%3Ayashsrv+is%3Amerged)
+- Built [YouTags Pro](https://play.google.com/store/apps/details?id=com.youtags.pro), 250K+ downloads on Google Play
+- Backend & DevOps
 
 📧 [yashteaches@gmail.com](mailto:yashteaches@gmail.com) · 🌳 [Linktree](https://linktr.ee/yashsrv)
 
